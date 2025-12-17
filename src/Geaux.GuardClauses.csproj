@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFrameworks>net8.0;net9.0</TargetFrameworks>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+		<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+		<LangVersion>latest</LangVersion>
+
+		<PackageId>Geaux.GuardClauses</PackageId>
+		<Version>1.2.0</Version>
+		<Authors>Brent Lee Rigsby</Authors>
+		<Company>GeauxCajunIT</Company>
+		<Description>Guard clause helpers for GeauxPlatform and general .NET applications.</Description>
+		<RepositoryUrl>https://github.com/GeauxCajunIT/GeauxPlatform</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>guard;guard-clauses;validation;GeauxPlatform</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Versions should be provided via Directory.Packages.props -->
+		<PackageReference Include="Geaux.SharedKernal" Version="1.2.0" />
+		<PackageReference Include="Microsoft.CodeAnalysis.NetAnalyzers" PrivateAssets="all" Version="8.0.0" />
+		<PackageReference Include="StyleCop.Analyzers" PrivateAssets="all" Version="1.1.118" />
+	</ItemGroup>
+
+</Project>

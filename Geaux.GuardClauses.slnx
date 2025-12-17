@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/index.md" />
+    <File Path="docs/toc.yml" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Geaux.GuardClauses.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Geaux.GuardClauses.Tests/Geaux.GuardClauses.Tests.csproj" />
+  </Folder>
+</Solution>
